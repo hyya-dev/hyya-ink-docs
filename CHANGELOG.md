@@ -2,6 +2,16 @@
 
 All notable changes to hYYa ink. **→ [Download the latest version](https://hyya.com/hyya-ink.html)**
 
+## 2.2.4 — Mac 2026-11-30
+
+New since Mac 2.2.2:
+
+- Finder's Open With lists hYYa ink for Markdown and the other formats it reads.
+- hYYa ink asks before closing a PDF whose highlights, underlines or strikethroughs are not saved yet, and Save Copy keeps your marks.
+- Apple's own rating request may now also appear when you close a document, once you have read a few different files over more than one visit. It never comes while you are reading, never right after you have said "Not now" to Pro, and at most once per version.
+- The **Rate the App** card in Settings goes away for good once you have tapped it to rate hYYa ink.
+- From this version hYYa ink for Mac runs on Macs with Apple silicon.
+
 ## 2.2.4 — Apple Vision Pro 2026-11-30 · iPhone & iPad 2026-11-28
 
 - iPhone and iPad: Fill & Sign: type, tick, date and sign right on the page. Saving the signed copy needs Pro or the 7-day trial.
