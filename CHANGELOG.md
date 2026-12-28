@@ -2,6 +2,13 @@
 
 All notable changes to hYYa ink. **→ [Download the latest version](https://hyya.com/hyya-ink.html)**
 
+## Android 2.2.4 — updated on Google Play 2026-12-29
+
+- Fill & Sign: a tick or cross sits in the middle of the box you tap, on screen and in the copy you save.
+- Text you add in Arabic, Greek, Russian and other scripts keeps its place in the saved copy.
+- Redacting, comparing and making long PDFs searchable use much less memory.
+- Damaged or unusual PDFs open more reliably in the editing tools.
+
 ## 2.2.4 — Mac 2026-11-30
 
 New since Mac 2.2.2:
