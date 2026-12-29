@@ -4,6 +4,7 @@ All notable changes to hYYa ink. **→ [Download the latest version](https://hyy
 
 ## Android 2.2.4 — updated on Google Play 2026-12-29
 
+- The purchase screen recovers by itself after a lost connection or a payment that didn't go through: it says what happened, and **Unlock Pro** stays ready to tap.
 - Fill & Sign: a tick or cross sits in the middle of the box you tap, on screen and in the copy you save.
 - Text you add in Arabic, Greek, Russian and other scripts keeps its place in the saved copy.
 - Redacting, comparing and making long PDFs searchable use much less memory.
