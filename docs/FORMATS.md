@@ -6,7 +6,7 @@ signature — then renders it with a purpose-built view inside the app. Every re
 
 **Find** works in Markdown, JSON, YAML, TOML, XML and code files, with the same find bar as PDFs.
 
-Viewing and previewing every format is **free forever**. Editing requires the
+Viewing and previewing every format is **free**. Editing requires the
 one-time Pro unlock.
 
 ---

@@ -14,7 +14,7 @@ registers as an *alternate* PDF handler, so it appears under **Open With** witho
 taking over Preview as your default. On Android, hYYa ink appears in the list of apps that can open a PDF, without
 becoming your default.
 
-Viewing is **free forever**.
+Viewing is **free**.
 
 ## Add text to a PDF
 

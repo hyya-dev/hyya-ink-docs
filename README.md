@@ -58,7 +58,7 @@ Full breakdown of what each format renders → **[docs/FORMATS.md](docs/FORMATS.
 
 ## Pricing
 
-Free to download and **free forever to read and preview** — including PDF export.
+Free to download and **free to read and preview** — including PDF export.
 Editing, signing and AI actions are a **one-time purchase**. No subscription.
 Buy once on the App Store and it unlocks on your Mac, iPad, iPhone and Apple Vision Pro. On Android,
 Pro is a separate one-time purchase through Google Play.

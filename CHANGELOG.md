@@ -6,6 +6,7 @@ All notable changes to hYYa ink. **→ [Download the latest version](https://hyy
 
 - The purchase screen recovers by itself after a lost connection or a payment that didn't go through: it says what happened, and **Unlock Pro** stays ready to tap.
 - Wherever hYYa ink offers Pro, it now says plainly: **One-time purchase. No subscription.**
+- Shorter, clearer wording on the purchase screen, in every language.
 - Fill & Sign: a tick or cross sits in the middle of the box you tap, on screen and in the copy you save.
 - Text you add in Arabic, Greek, Russian and other scripts keeps its place in the saved copy.
 - Redacting, comparing and making long PDFs searchable use much less memory.

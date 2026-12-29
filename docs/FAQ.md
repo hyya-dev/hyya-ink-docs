@@ -21,8 +21,8 @@ Language & Region → Applications**.
 ## Pricing & licensing
 
 ### Is hYYa ink a subscription?
-No. Reading and previewing every format — including exporting to PDF — is **free
-forever**. Editing (including adding text to a PDF and signing it) and AI actions are unlocked
+No. Reading and previewing every format — including exporting to PDF — is **free**.
+Editing (including adding text to a PDF and signing it) and AI actions are unlocked
 with a **single one-time purchase**.
 
 ### Do I have to buy it twice for Mac and iPhone?
