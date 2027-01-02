@@ -2,6 +2,12 @@
 
 All notable changes to hYYa ink. **→ [Download the latest version](https://hyya.com/hyya-ink.html)**
 
+## Android 2.2.4 — updated on Google Play 2027-01-02
+
+- Redacting a very tall PDF page keeps the whole page sharp in the saved copy.
+- Replacement text on very tall pages is sized to fit its line.
+- A label on the purchase screen no longer breaks in two in some languages.
+
 ## Android 2.2.4 — updated on Google Play 2026-12-29
 
 - The purchase screen recovers by itself after a lost connection or a payment that didn't go through: it says what happened, and **Unlock Pro** stays ready to tap.
